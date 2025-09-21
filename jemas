@@ -1,0 +1,122 @@
+   Console.Write("\nLinkedlist");
+            Console.Write("\n");
+            LinkedList<int> mylist = new LinkedList<int>();
+            mylist.AddFirst(1);
+            mylist.AddFirst(2);
+            mylist.AddFirst(3);
+            mylist.AddFirst(4);
+
+            LinkedListNode<int> newnode = mylist.Find(4);
+
+            if (newnode != null)
+            {
+                mylist.AddBefore(newnode,99);
+                 
+            }       
+            foreach (int item in mylist)
+            {
+                Console.Write(item + " ");
+            }
+            Console.WriteLine();
+            LinkedListNode<int> newnode1 = mylist.Find(99);
+
+            if (newnode != null)
+            {
+                mylist.AddBefore(newnode, 0);
+
+            }
+            foreach (int item in mylist)
+            {
+                Console.Write(item + " ");
+            }
+            Console.WriteLine();
+
+            LinkedListNode<int> removednode1 = mylist.Find(1);
+            if (removednode1 != null)
+            {
+                mylist.Remove(1);
+                Console.WriteLine("Data Removed : " + removednode1.Value);
+              
+            } 
+            foreach (int item in mylist)
+            {
+                Console.Write(item + " ");
+            }
+            Console.WriteLine();
+
+
+
+            LinkedListNode<int> removednode2 = mylist.Find(2);
+            if (removednode2 != null)
+            {
+                mylist.Remove(2);
+                Console.WriteLine("Data Removed : " + removednode2.Value);
+
+            }
+            foreach (int item in mylist)
+            {
+                Console.Write(item + " ");
+            }
+            Console.WriteLine();
+
+          
+            LinkedListNode<int> removednode3 = mylist.Find(3);
+            if (removednode3 != null)
+            {
+                mylist.Remove(3);
+                Console.WriteLine("Data Removed : " + removednode3.Value);
+
+            }
+            foreach (int item in mylist)
+            {
+                Console.Write(item + " ");
+            }
+            Console.WriteLine();
+
+           
+
+            LinkedListNode<int> removednode4 = mylist.Find(4);
+            if (removednode4 != null)
+            {
+                mylist.Remove(4);
+                Console.WriteLine("Data Removed : " + removednode4.Value);
+            }
+            foreach (int item in mylist)
+            {
+                Console.Write(item + " ");
+            }
+            Console.WriteLine();
+
+           
+
+            LinkedListNode<int> removednode5 = mylist.Find(99);
+            if (removednode5 != null)
+            {
+                mylist.Remove(99);
+                Console.WriteLine("Data Removed : " + removednode5.Value);
+
+            }
+            foreach (int item in mylist)
+            {
+                Console.Write(item + " ");
+            }
+
+            Console.WriteLine();
+
+            LinkedListNode<int> removednode6 = mylist.Find(0);
+            if (removednode6 != null)
+            {
+                mylist.Remove(0);
+                Console.WriteLine("Data Removed : " + removednode6.Value);
+
+            }
+            if (mylist.Count> 0)
+            {
+                Console.Write("element found : " + mylist.Count);
+            }
+            else
+            {
+                Console.Write("Elements found: "+ mylist.Count);
+            }
+            Console.WriteLine();
+            Console.ReadKey();
